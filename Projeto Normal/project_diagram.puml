@@ -1,0 +1,61 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+' Definição de classes e heranças
+class Engine{}
+class App {}
+class Jogo {}
+Engine <|-- Jogo
+class Mochila {}
+class ObjConteiner {}
+Objeto <|-- ObjConteiner
+class Boss {}
+Personagem <|-- Boss
+class BossFight {}
+class PersonagemPrincipal {}
+Personagem <|-- PersonagemPrincipal
+class ChaveDeFenda {}
+Ferramenta <|-- ChaveDeFenda
+class Dinamite {}
+Ferramenta <|-- Dinamite
+class Faca {}
+Ferramenta <|-- Faca
+class Isqueiro {}
+Ferramenta <|-- Isqueiro
+class Lupa {}
+Ferramenta <|-- Lupa
+class Vela {}
+Ferramenta <|-- Vela
+class Alavanca {}
+Objeto <|-- Alavanca
+class AltarVelas {}
+Objeto <|-- AltarVelas
+class Detonador {}
+Objeto <|-- Detonador
+class Escrivaninha {}
+Objeto <|-- Escrivaninha
+class Lustre {}
+Objeto <|-- Lustre
+class Padlock {}
+Objeto <|-- Padlock
+class Pagina {}
+Objeto <|-- Pagina
+class ParedeSuspeita {}
+Objeto <|-- ParedeSuspeita
+class Quadro {}
+Objeto <|-- Quadro
+class Ventilacao {}
+Objeto <|-- Ventilacao
+class Corredor {}
+Sala <|-- Corredor
+class SalaAltarVelas {}
+Sala <|-- SalaAltarVelas
+class SalaHexagonal {}
+Sala <|-- SalaHexagonal
+class SalaInicial {}
+Sala <|-- SalaInicial
+class SalaSecreta {}
+Sala <|-- SalaSecreta
+class SalaSemiCircular {}
+Sala <|-- SalaSemiCircular
+@enduml
